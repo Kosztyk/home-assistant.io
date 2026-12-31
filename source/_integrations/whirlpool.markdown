@@ -129,8 +129,9 @@ The `whirlpool` sensor platform integrates Whirlpool Washer and Dryer systems in
 
 ### Switch
 
-On the air conditioner's device page, you can turn the following modes on or off. Home Assistant only shows switches that your model supports.
+On the air conditioner's device page, Home Assistant shows only the switches that your model supports.
 
+- **Display** turns the indoor unit's display on or off without changing the operating mode. You can find it under **Configuration**.
 - **Turbo mode** helps the room reach the target temperature faster.
 - **Eco mode** reduces energy use.
 - **Quiet mode** reduces fan noise.
